@@ -33,7 +33,6 @@ pipeline {
     options {
         timestamps()
         timeout(time: 5, unit: 'MINUTES')
-        ansiColor('xterm')
         buildDiscarder(logRotator(numToKeepStr: '20'))
         disableConcurrentBuilds()
     }
